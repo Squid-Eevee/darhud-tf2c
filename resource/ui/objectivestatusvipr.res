@@ -100,7 +100,7 @@
 		"wide"				"30"
 		"tall"				"30"
 		
-		"image"				"resource/svgs/meters/skull.svg"
+		"image"				"resource/svgs/meters/ico_skull.svg"
 		"scaleimage"			"1"
 		"drawcolor"			"ObjectiveLabel"
 		
